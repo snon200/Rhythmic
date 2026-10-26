@@ -7,7 +7,6 @@ Shipped product name is **Rhythmic** / **Rhythmic- Play Any Song!** (this repo i
 ## Links
 
 - [Snon Apps on Google Play](https://play.google.com/store/apps/dev?id=8134158059265445905) (Rhythmic is published under this developer account)
-- [itch.io](https://snon200.itch.io/)
 
 ## Gameplay
 
