@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "171061259444",
+    "firebase_url": "https://rhythmic-c2dd5.firebaseio.com",
+    "project_id": "rhythmic-c2dd5",
+    "storage_bucket": "rhythmic-c2dd5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171061259444:android:785ba67e4d3eda72",
+        "android_client_info": {
+          "package_name": "com.AcappellaGames.Rhythmic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "171061259444-c8e9vvsqbbki4o41v0cv7f5koeegi5np.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPoY4B4JsNrItC-GZYE8Bj45QS4gGM1As"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "171061259444-c8e9vvsqbbki4o41v0cv7f5koeegi5np.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
