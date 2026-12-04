@@ -1,6 +1,6 @@
 # Rhythmic
 
-Audio-reactive rhythm runner in Unity. The game reads songs from the device, analyzes the spectrum, and spawns notes and obstacles that you jump or swipe through. Scores go to a Firebase leaderboard.
+Procedurally generated rhythm runner in Unity. The game reads songs from the device, analyzes the spectrum, and spawns notes and obstacles that you jump or swipe through. Scores go to a Firebase leaderboard.
 
 <img width="2048" height="921" alt="image" src="https://github.com/user-attachments/assets/4a004e11-0b5a-4d74-8caa-47a4fb1058ee" />
 
@@ -11,7 +11,7 @@ Audio-reactive rhythm runner in Unity. The game reads songs from the device, ana
 ## Gameplay
 
 - Load music from local storage (Android storage permission on first launch)
-- Notes spawn from volume changes in the track
+- Notes spawn from volume/tone changes in the track
 - Easy / Medium / Hard change note speed, HP, and obstacle size
 - Username, high scores, and settings persist with PlayerPrefs
 - Online leaderboard via Firebase Realtime Database
