@@ -2,7 +2,7 @@
 
 Audio-reactive rhythm runner in Unity. The game reads songs from the device, analyzes the spectrum, and spawns notes and obstacles that you jump or swipe through. Scores go to a Firebase leaderboard.
 
-Shipped product name is **Rhythmic** / **Rhythmic- Play Any Song!** (this repo is named Rhythm).
+<img width="2048" height="921" alt="image" src="https://github.com/user-attachments/assets/4a004e11-0b5a-4d74-8caa-47a4fb1058ee" />
 
 ## Links
 
